@@ -15,24 +15,43 @@ Outputs:
 import argparse
 import base64
 import os
-import sys
 
 BRAND_ASSETS = [
     { 'id': 'drip-logo', 'file': 'diabetic-life-drip-logo.png', 'label': 'DIABETIC LIFE™ Drip Logo' },
-    { 'id': 'wordmark',  'file': 'low-life-legends-arched.svg', 'label': 'LOW LIFE LEGENDS™ Arched Wordmark' },
-    { 'id': 'mascot',    'file': 'lil-drip-mascot-crest.png', 'label': 'LIL DRIP™ Mascot Crest' },
+    { 'id': 'wordmark',  'file': 'low-life-legends-arched.png', 'alt': 'low-life-legends-arched.svg', 'label': 'LOW LIFE LEGENDS™ Arched Wordmark' },
+    { 'id': 'mascot',    'file': 'lil-drip-mascot-crest.png',   'label': 'LIL DRIP™ Mascot Crest' },
 ]
 
 DEFAULT_DIR = os.path.join('assets', 'logo')
 
 
 def to_data_uri(path):
-    ext = os.path.splitext(path)[1].lower()
-    mime = {'.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
-            '.gif': 'image/gif', '.svg': 'image/svg+xml', '.webp': 'image/webp'}.get(ext, 'image/png')
     with open(path, 'rb') as f:
-        b64 = base64.b64encode(f.read()).decode('ascii')
+        raw = f.read()
+    # Detect actual mime from magic bytes or extension
+    if raw.startswith(b'\xff\xd8\xff'):
+        mime = 'image/jpeg'
+    elif raw.startswith(b'\x89PNG'):
+        mime = 'image/png'
+    elif raw.lstrip().startswith(b'<svg') or path.lower().endswith('.svg'):
+        mime = 'image/svg+xml'
+    else:
+        ext = os.path.splitext(path)[1].lower()
+        mime = {'.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
+                '.gif': 'image/gif', '.svg': 'image/svg+xml', '.webp': 'image/webp'}.get(ext, 'image/png')
+    b64 = base64.b64encode(raw).decode('ascii')
     return f'data:{mime};base64,{b64}'
+
+
+def resolve_path(directory, asset):
+    primary = os.path.join(directory, asset['file'])
+    if os.path.exists(primary):
+        return primary
+    if 'alt' in asset:
+        alt = os.path.join(directory, asset['alt'])
+        if os.path.exists(alt):
+            return alt
+    return None
 
 
 def main():
@@ -44,26 +63,23 @@ def main():
 
     if args.list:
         print(f'Scanning {args.dir} ...')
-        found = {}
         for a in BRAND_ASSETS:
-            p = os.path.join(args.dir, a['file'])
-            if os.path.exists(p):
-                found[a['id']] = os.path.getsize(p)
-        for a in BRAND_ASSETS:
-            print(f"  {a['id']:12s} {'FOUND' if a['id'] in found else 'MISSING'}  {a['file']}")
+            p = resolve_path(args.dir, a)
+            status = f'FOUND ({os.path.getsize(p)} bytes)' if p else 'MISSING'
+            print(f"  {a['id']:12s} {status}  {a['file']}")
         return
 
     lines = [
         '// AUTO-GENERATED — do not edit by hand. Run: python3 scripts/asset-sync.py',
-        "/* Low Life Legends™  •  brand asset loader */",
-        "window.BRAND_ASSETS = {",
+        '/* Low Life Legends™  •  brand asset loader */',
+        'window.BRAND_ASSETS_DATA = {',
     ]
     any_found = False
     for a in BRAND_ASSETS:
-        p = os.path.join(args.dir, a['file'])
-        if os.path.exists(p):
+        p = resolve_path(args.dir, a)
+        if p:
             uri = to_data_uri(p)
-            lines.append(f"  '{a['id']}': {uri},   // {a['label']}")
+            lines.append(f"  '{a['id']}': '{uri}', // {a['label']}")
             any_found = True
         else:
             lines.append(f"  // '{a['id']}': MISSING — {a['file']}  (upload via Sprayer dropzone)")

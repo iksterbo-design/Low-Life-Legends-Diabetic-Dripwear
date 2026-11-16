@@ -3,328 +3,610 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Low Life Legends™ Diabetic Dripwear — streetwear pride for the diabetic warrior. 33 T-shirts for the whole crew.">
-<title>Low Life Legends™ — Diabetic Dripwear Storefront</title>
+<meta name="description" content="Low Life Legends™ Diabetic Dripwear — Fearless streetwear pride for the diabetic warrior &amp; the whole family crew. 33 T-shirts, Spray Lab customizer, family crew bundles, 97 mg/dL Lil Drip lore.">
+<meta name="theme-color" content="#0D3B52">
+<title>Low Life Legends™ — Diabetic Dripwear Storefront (33 Tees · Spray Lab · Crew Bundles)</title>
+<link rel="manifest" href="public/manifest.webmanifest">
 <link rel="stylesheet" href="css/styles.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect fill='%2308090C' width='32' height='32'/><path fill='%23FFE600' d='M16 6c2 0 3.4.5 4.4 1.4l7 5-6.4 5.9c1 1.2 1.5 2.5 1.5 4v10c0 2.2-1.8 4-4 4s-4-1.8-4-4V16.5c0-1.5.5-2.8 1.5-4L16 6z'/><circle cx='16' cy='13' r='1.6' fill='%23FF148A'/></svg>">
-<script>
-  // graceful audio context unlock
-  document.addEventListener('click', () => { try { const a = new AudioContext(); a.close(); } catch(e) {} }, { once: true });
-</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect fill='%2308090C' width='32' height='32' rx='6'/><path fill='%23FFE600' d='M16 4C16 4 8 13 8 19a8 8 0 0016 0c0-6-8-15-8-15z'/><circle cx='16' cy='19' r='3.5' fill='%23FF148A'/></svg>">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to shop</a>
+<a class="skip-link" href="#shop">Skip to 33-Tee Shop</a>
 
 <!-- ═══ SPRAY-PAINT OVERLAYS (decorative) ═══ -->
 <div class="spray-overlay" aria-hidden="true"></div>
 
+<!-- ═══ STREETWEAR MARQUEE TICKER ═══ -->
+<div class="ticker-bar" aria-label="Store announcements">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="dot"></span> LOW LiFE LEGENDS™ · DIABETIC DRIPWEAR FLAGSHIP LINE</span>
+    <span class="ticker-item"><span class="dot"></span> LIL DRIP HOLDS THE METER AT 97 mg/dL</span>
+    <span class="ticker-item"><span class="dot"></span> ALL 33 FAMILY &amp; CREW TEES IN STOCK</span>
+    <span class="ticker-item"><span class="dot"></span> 3+ TEES = 15% OFF · 5+ TEES = 25% OFF AUTOMATICALLY</span>
+    <span class="ticker-item"><span class="dot"></span> 230 GSM HEAVYWEIGHT COMBED COTTON · CGM &amp; PUMP FRIENDLY</span>
+    <span class="ticker-item"><span class="dot"></span> USE CODE LILDRIP97 FOR EXTRA 10% OFF AT CHECKOUT</span>
+    <span class="ticker-item"><span class="dot"></span> LOW LiFE LEGENDS™ · DIABETIC DRIPWEAR FLAGSHIP LINE</span>
+    <span class="ticker-item"><span class="dot"></span> LIL DRIP HOLDS THE METER AT 97 mg/dL</span>
+    <span class="ticker-item"><span class="dot"></span> ALL 33 FAMILY &amp; CREW TEES IN STOCK</span>
+    <span class="ticker-item"><span class="dot"></span> 3+ TEES = 15% OFF · 5+ TEES = 25% OFF AUTOMATICALLY</span>
+  </div>
+</div>
+
 <!-- ═══ HEADER / NAV ═══ -->
 <header class="topbar">
   <div class="wrap">
-    <div class="brand-row">
+    <a href="#top" class="brand-row" aria-label="Low Life Legends Diabetic Dripwear Home">
       <span class="brand-logo" aria-hidden="true">
-        <svg viewBox="0 0 200 60" width="100%" height="100%" style="max-width:140px">
+        <svg viewBox="0 0 230 64" width="100%" height="100%">
           <defs>
-            <linearGradient id="wg" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#FFE600"/><stop offset="1" stop-color="#FF148A"/>
-            </linearGradient>
-            <linearGradient id="wg2" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#08090C"/><stop offset="1" stop-color="#B8BCC2"/>
+            <linearGradient id="hdr-volt" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FFE600"/><stop offset="1" stop-color="#FFB800"/>
             </linearGradient>
           </defs>
-          <text x="4" y="42" font-family="Arial Black" font-size="34" font-weight="900" fill="#FFE600" stroke="#08090C" stroke-width="3">LOW</text>
-          <text x="4" y="56" font-family="Arial Black" font-size="22" font-weight="900" fill="#FF148A" stroke="#08090C" stroke-width="3">LIF</text>
-          <text x="150" y="42" font-family="Arial Black" font-size="34" font-weight="900" fill="#FF148A" stroke="#08090C" stroke-width="3">LEGENDS</text>
-          <text x="152" y="56" font-family="Arial Black" font-size="22" font-weight="900" fill="#FFE600" stroke="#08090C" stroke-width="3">™</text>
+          <text x="4" y="34" font-family="'Arial Black', Impact, sans-serif" font-size="30" font-weight="900" fill="url(#hdr-volt)" stroke="#08090C" stroke-width="4" paint-order="stroke">LOW LiFE</text>
+          <text x="4" y="57" font-family="'Arial Black', Impact, sans-serif" font-size="24" font-weight="900" fill="#FF148A" stroke="#08090C" stroke-width="4" paint-order="stroke">LEGENDS™</text>
+          <circle cx="204" cy="22" r="13" fill="#00D4FF" stroke="#08090C" stroke-width="3"/>
+          <text x="204" y="27" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" font-weight="900" fill="#08090C">97</text>
         </svg>
       </span>
-      <span class="brand-name">Low <span style="color:var(--magenta)">Life</span> Legends™</span>
-    </div>
+      <span class="brand-name">
+        Low <span style="color:var(--magenta)">Life</span> Legends™
+        <span class="sub-tag">Diabetic Dripwear™</span>
+      </span>
+    </a>
     <ul class="nav" id="nav">
-      <li><a href="#shop">Shop</a></li>
+      <li><a href="#shop">Shop 33 Tees</a></li>
       <li><a href="#spray-lab">Spray Lab</a></li>
-      <li><a href="#story">Lil Drip</a></li>
-      <li><a href="#bundles">Bundles</a></li>
-      <li><a href="#" id="cart-btn">Drive Cart <span class="count" id="cart-badge">0</span></a></li>
-      <li><button class="btn ghost" id="sound-toggle" style="font-size:.72rem;padding:8px 10px;letter-spacing:1px;"><span id="sound-icon">✦</span> Sound</button></li>
-      <li><button class="btn ghost" id="notify-btn" style="font-size:.72rem;padding:8px 10px;letter-spacing:1px;">🔔 Notif</button></li>
+      <li><a href="#brand-vault">Brand Art</a></li>
+      <li><a href="#bundles">Crew Bundles</a></li>
+      <li><a href="#story">Lil Drip Lore</a></li>
+      <li><a href="#" id="cart-btn" class="nav-cart-btn">🛍️ Drip Bag <span class="count" id="cart-badge">0</span></a></li>
+      <li><button class="btn ghost" id="sound-toggle" style="font-size:.72rem;padding:7px 10px;"><span id="sound-icon">✦</span> Sound</button></li>
+      <li><button class="btn ghost" id="notify-btn" style="font-size:.72rem;padding:7px 10px;">🔔 Alerts</button></li>
     </ul>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span></button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">☰</button>
   </div>
 </header>
 
+<main id="main">
 <!-- ═══ HERO ═══ -->
 <section class="hero" id="top">
   <div class="hero-art" id="hero-art" aria-hidden="true">
     <svg viewBox="0 0 1200 800" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <radialGradient id="g1" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FFE600" stop-opacity=".55"/>
+        <radialGradient id="g1" cx="25%" cy="25%" r="45%">
+          <stop offset="0" stop-color="#FFE600" stop-opacity=".35"/>
           <stop offset="1" stop-color="#FFE600" stop-opacity="0"/>
         </radialGradient>
-        <radialGradient id="g2" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#FF148A" stop-opacity=".45"/>
+        <radialGradient id="g2" cx="80%" cy="20%" r="45%">
+          <stop offset="0" stop-color="#FF148A" stop-opacity=".35"/>
           <stop offset="1" stop-color="#FF148A" stop-opacity="0"/>
         </radialGradient>
-        <radialGradient id="g3" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stop-color="#00D4FF" stop-opacity=".4"/>
+        <radialGradient id="g3" cx="65%" cy="75%" r="45%">
+          <stop offset="0" stop-color="#00D4FF" stop-opacity=".32"/>
           <stop offset="1" stop-color="#00D4FF" stop-opacity="0"/>
         </radialGradient>
-        <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#08090C"/><stop offset="1" stop-color="#0D3B52"/>
-        </linearGradient>
       </defs>
-      <rect width="1200" height="800" fill="url(#g4)"/>
-      <g opacity=".7">
-        <circle cx="220" cy="180" r="140" fill="#FFE600" opacity=".07"/>
-        <circle cx="960" cy="140" r="110" fill="#FF148A" opacity=".06"/>
-        <circle cx="760" cy="640" r="130" fill="#00D4FF" opacity=".06"/>
-        <circle cx="360" cy="660" r="90" fill="#FFE600" opacity=".06"/>
+      <rect width="1200" height="800" fill="url(#g1)"/>
+      <rect width="1200" height="800" fill="url(#g2)"/>
+      <rect width="1200" height="800" fill="url(#g3)"/>
+      <g stroke="#FFE600" stroke-width="2.5" fill="none" opacity=".28">
+        <path d="M120 180 Q280 60 440 160"/>
+        <path d="M1080 140 Q920 60 760 160"/>
+        <path d="M220 680 Q400 560 580 660"/>
       </g>
-      <g stroke="#FFE600" stroke-width="2" fill="none" opacity=".35">
-        <path d="M200 200 Q300 100 420 180"/>
-        <path d="M1000 120 Q900 80 780 160"/>
-        <path d="M600 500 Q700 380 820 460"/>
-        <path d="M300 700 Q400 600 520 660"/>
+      <g fill="#FFE600" opacity=".65">
+        <circle cx="280" cy="160" r="4"/><circle cx="360" cy="130" r="2.5"/><circle cx="217" cy="217" r="3"/>
+        <circle cx="980" cy="170" r="4"/><circle cx="1040" cy="140" r="2.5"/><circle cx="943" cy="200" r="3"/>
       </g>
-      <g fill="#FFE600" opacity=".9">
-        <circle cx="280" cy="160" r="3"/><circle cx="360" cy="130" r="2"/><circle cx="217" cy="217" r="2"/>
-        <circle cx="980" cy="170" r="3"/><circle cx="1040" cy="140" r="2"/><circle cx="943" cy="200" r="2"/>
-        <circle cx="780" cy="660" r="3"/><circle cx="860" cy="620" r="2"/><circle cx="738" cy="710" r="2"/>
-        <circle cx="400" cy="680" r="3"/><circle cx="470" cy="640" r="2"/>
+      <g fill="#FF148A" opacity=".55">
+        <circle cx="780" cy="660" r="5"/><circle cx="860" cy="620" r="3"/><circle cx="738" cy="710" r="2.5"/>
+        <circle cx="400" cy="680" r="4"/><circle cx="470" cy="640" r="3"/>
       </g>
-      <text x="600" y="420" font-family="Arial Black" font-size="74" font-weight="900" fill="#FFE600" stroke="#08090C" stroke-width="6" text-anchor="middle" letter-spacing="2" opacity=".95">LOW</text>
-      <text x="600" y="490" font-family="Arial Black" font-size="40" font-weight="900" fill="#FF148A" stroke="#08090C" stroke-width="6" text-anchor="middle" letter-spacing="2" opacity=".95">LiFE</text>
-      <text x="600" y="545" font-family="Arial Black" font-size="40" font-weight="900" fill="#00D4FF" stroke="#08090C" stroke-width="6" text-anchor="middle" letter-spacing="2" opacity=".9">LEGENDS™</text>
-      <circle cx="600" cy="600" r="22" fill="#FFE600"/>
-      <path d="M585 600 L600 585 L615 600" stroke="#08090C" stroke-width="4" fill="none"/>
     </svg>
   </div>
+
   <div class="wrap">
-    <div class="hero-content">
-      <div class="hero-kicker">Diabetic Dripwear™  ·  Flagship Line</div>
-      <h1>LOW <span class="volt">LiFE</span> <span class="magenta">LEGENDS™</span><br>DIABETIC DRIPWEAR</h1>
-      <p class="hero-sub">33 T-shirts for the whole crew. The living extension of the official artwork — aerosol pride, 97 mg/dL legend, fearless streetwear.</p>
-      <div class="hero-actions">
-        <a class="btn primary" href="#shop"><span class="wiggle">✦</span> Shop All 33 Tees</a>
-        <a class="btn secondary" href="#spray-lab"><span class="wiggle">✦</span> Build Your Family Crew Bundle</a>
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-kicker">✦ Official Streetwear Flagship · 97 mg/dL Certified</div>
+        <h1>LOW <span class="volt">LiFE</span> <span class="magenta">LEGENDS™</span><br><span class="cyan">DIABETIC</span> DRIPWEAR</h1>
+        <p class="hero-sub">
+          Fearless aerosol street pride for the diabetic warrior and the whole family crew.
+          <strong>33 heavyweight tees</strong> across Youth, Teen, and Adult fits — repping
+          <strong>DIABETIC LIFE™</strong> on the chest, the <strong>Lil Drip 97 mg/dL</strong> crest on the sleeve, and your crew role on the back.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-pill"><div class="num">33</div><div class="lbl">Signature Tees</div></div>
+          <div class="stat-pill"><div class="num">97</div><div class="lbl">mg/dL Legend</div></div>
+          <div class="stat-pill"><div class="num">230g</div><div class="lbl">Heavyweight Fit</div></div>
+          <div class="stat-pill"><div class="num">25%</div><div class="lbl">Crew Bundle Off</div></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#shop"><span class="wiggle">✦</span> Shop All 33 Tees</a>
+          <a class="btn secondary" href="#spray-lab">🎨 Customize in Spray Lab</a>
+          <a class="btn ghost" href="#bundles">📦 Build Family Bundle</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase-card">
+        <span class="hero-showcase-badge">LIL DRIP™ · OFFICIAL MASCOT</span>
+        <div class="hero-mascot-frame" id="hero-mascot-frame">
+          <img id="hero-mascot-img" src="assets/logo/lil-drip-mascot-crest.png" alt="Lil Drip Mascot holding 97 mg/dL glucose meter in pink camo hoodie">
+        </div>
+        <div class="hero-mascot-caption">
+          <div>
+            <div class="title">LIL DRIP™ &amp; THE 97 mg/dL METER</div>
+            <div class="sub">Pink Camo Hoodie · Crowned Street Warrior</div>
+          </div>
+          <div class="cgm-readout">
+            <span class="val">97 mg/dL</span>
+            <span class="unit">● In Range</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
+
   <div class="hero-upload">
-    <span class="dropzone" id="hero-upload">📦 Drop your 3 brand files here</span>
+    <span>🎨 Custom Brand Files:</span>
+    <span class="dropzone" id="hero-upload" role="button" tabindex="0">📦 Drop or Click to Swap 3 Brand Logos</span>
     <input type="file" id="hero-upload-input" accept="image/*" multiple>
   </div>
 </section>
 
-<!-- ═══ SPRAY LAB — CUSTOMIZER ═══ -->
+<!-- ═══ OFFICIAL BRAND ARTWORK VAULT ═══ -->
+<section class="brand-vault" id="brand-vault">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>✦ Official Brand Artwork <span class="run">DIABETIC LIFE™ · LOW LIFE LEGENDS™ · LIL DRIP™</span></h2>
+      <p style="color:rgba(255,255,255,.68);margin-top:6px;">
+        Every tee in the collection is built from these three official artwork pillars. Preview them below, test them live in the Spray Lab, or drop your own custom art files onto any slot.
+      </p>
+    </div>
+    <div class="vault-grid" id="vault-grid">
+      <article class="vault-card">
+        <div class="vault-img-wrap">
+          <span class="vault-pill">01 · Chest Graphic</span>
+          <img id="vault-img-drip-logo" src="assets/logo/diabetic-life-drip-logo.png" alt="DIABETIC LIFE Drip Logo">
+        </div>
+        <div class="vault-body">
+          <h3>DIABETIC LIFE™ Drip Logo</h3>
+          <p>3D metallic silver and volt yellow dripping block letters with hot-pink and electric-cyan aerosol mist.</p>
+          <div class="vault-actions">
+            <button class="btn primary" data-try-art="drip">Try in Spray Lab</button>
+            <button class="btn ghost" data-upload-slot="drip-logo">Swap Image</button>
+          </div>
+        </div>
+      </article>
+      <article class="vault-card">
+        <div class="vault-img-wrap">
+          <span class="vault-pill">02 · Back Wordmark</span>
+          <img id="vault-img-wordmark" src="assets/logo/low-life-legends-arched.png" alt="LOW LIFE LEGENDS Arched Wordmark">
+        </div>
+        <div class="vault-body">
+          <h3>LOW LIFE LEGENDS™ Arched Wordmark</h3>
+          <p>Full-shoulder arched 3D graffiti wordmark with magenta extrusions and electric cyan paint drips.</p>
+          <div class="vault-actions">
+            <button class="btn primary" data-try-art="bolt">Try in Spray Lab</button>
+            <button class="btn ghost" data-upload-slot="wordmark">Swap Image</button>
+          </div>
+        </div>
+      </article>
+      <article class="vault-card">
+        <div class="vault-img-wrap">
+          <span class="vault-pill">03 · Mascot Crest</span>
+          <img id="vault-img-mascot" src="assets/logo/lil-drip-mascot-crest.png" alt="LIL DRIP Mascot Crest">
+        </div>
+        <div class="vault-body">
+          <h3>LIL DRIP™ Mascot Crest (97 mg/dL)</h3>
+          <p>The founder’s son in his iconic pink-and-black camo hoodie holding the meter at a legendary 97 mg/dL.</p>
+          <div class="vault-actions">
+            <button class="btn primary" data-try-art="legend">Try in Spray Lab</button>
+            <button class="btn ghost" data-upload-slot="mascot">Swap Image</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SPRAY LAB — LIVE T-SHIRT CUSTOMIZER ═══ -->
 <section class="spray-lab" id="spray-lab">
   <div class="wrap">
     <div class="slab">
       <div class="slab-head">
-        <h2>✦ Spray Lab <span class="sub">— live T-shirt customizer studio</span></h2>
-        <span class="sub" style="font-size:.7rem">front print + sleeve badge + fit sizing</span>
+        <h2>✦ Spray Lab <span class="sub">— Live 230 GSM T-Shirt Customizer Studio</span></h2>
+        <span class="sub">Chest Print · Back Arch · Left-Sleeve Role Crest · Custom Meter Readout</span>
       </div>
-      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:20px; padding:18px;">
-        <div>
-          <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
-            <div id="base-swatch" style="width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.4);box-shadow:var(--shadow-2);"></div>
-            <div style="font-weight:700;color:var(--white)" id="base-name">Jet Black</div>
+
+      <div class="studio-layout">
+        <!-- Left: Live Interactive Shirt Stage -->
+        <div class="studio-stage">
+          <div class="stage-toolbar">
+            <div class="stage-badge">
+              <span id="base-swatch" style="width:16px;height:16px;border-radius:50%;background:#08090C;border:2px solid #fff;display:inline-block;"></span>
+              <span id="base-name">Jet Black</span> · <span id="size-label">Adult L</span>
+            </div>
+            <div class="view-toggle" id="studio-view-toggle">
+              <button type="button" class="view-btn active" data-studio-view="front">Front View</button>
+              <button type="button" class="view-btn" data-studio-view="back">Back View</button>
+              <button type="button" class="view-btn" data-studio-view="art">Hi-Res Art</button>
+            </div>
           </div>
-          <div class="swatches" id="customizer-tabs" style="flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px;">
-            ${BASE_COLORS.map(b => `<label class="swatch"><input type="radio" name="base" value="${b.id}"><span class="dot" style="background:${b.hex}"></span><span class="tag">${b.name}</span></label>`).join('')}
+
+          <div class="shirt-mockup-wrap">
+            <div class="shirt-mockup" id="shirt-mockup">
+              <div id="shirt-front" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+                <div id="role-badge" class="sr-only">Adult</div>
+                <div id="shirt-graphic" style="width:100%;height:100%;"></div>
+              </div>
+            </div>
           </div>
-          <div class="swatches" style="margin-top:10px; flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px;">
-            ${GRAPHIC_STYLES.map(g => `<label class="swatch"><input type="radio" name="style" value="${g.id}"><span class="dot" style="background:${g.color}"></span><span class="tag">${g.label}</span></label>`).join('')}
+
+          <div style="display:flex;justify-content:space-between;width:100%;margin-top:10px;font-size:.75rem;color:rgba(255,255,255,.6);">
+            <span>230 GSM Heavyweight Street Fit</span>
+            <span style="color:var(--volt);font-weight:800;">Custom Studio Edition · $36</span>
           </div>
         </div>
-        <div>
-          <div style="margin-bottom:10px;"><span style="color:rgba(255,255,255,.6);font-size:.75rem;text-transform:uppercase;letter-spacing:1px;">Role Edition Tag</span></div>
-          <select id="customizer-role" class="search" style="background:var(--ink);color:var(--white);border:1px solid rgba(255,255,255,.2);padding:10px 12px;border-radius:6px;width:100%;">
-            ${ROLES.map(r => `<option value="${r}">${r}</option>`).join('')}
-          </select>
-          <div style="margin-top:10px;"><span style="color:rgba(255,255,255,.6);font-size:.75rem;text-transform:uppercase;letter-spacing:1px;">Size</span></div>
-          <select id="customizer-size" class="search" style="background:var(--ink);color:var(--white);border:1px solid rgba(255,255,255,.2);padding:10px 12px;border-radius:6px;width:100%;">
-            ${SIZES.map(s => `<option value="${s}">${s}</option>`).join('')}
-          </select>
-          <small id="size-label" style="color:rgba(255,255,255,.55);font-size:.75rem;letter-spacing:1px;"></small>
-        </div>
-      </div>
-      <div class="shirt-mockup-wrap" style="margin:18px auto 0;">
-        <div class="shirt-mockup" id="shirt-mockup">
-          <div class="front" id="shirt-front">
-            <div class="badge" id="role-badge"></div>
-            <div class="graphic" id="shirt-graphic"></div>
-            <div class="sleeve-rect"></div>
+
+        <!-- Right: Studio Controls -->
+        <div class="studio-controls">
+          <div class="ctrl-group">
+            <div class="ctrl-label"><span>1. Base Tee Colorway</span><strong id="ctrl-base-label">Jet Black</strong></div>
+            <div class="swatches" id="customizer-tabs">
+              <label class="swatch active"><input type="radio" name="base" value="black" checked><span class="dot" style="background:#08090C"></span><span class="tag">Jet Black</span></label>
+              <label class="swatch"><input type="radio" name="base" value="petrol"><span class="dot" style="background:#0D3B52"></span><span class="tag">Petrol Alley Blue</span></label>
+              <label class="swatch"><input type="radio" name="base" value="alley"><span class="dot" style="background:#071E2B"></span><span class="tag">Night Alley Navy</span></label>
+              <label class="swatch"><input type="radio" name="base" value="camo"><span class="dot" style="background:#FF148A"></span><span class="tag">Hot Pink Camo</span></label>
+              <label class="swatch"><input type="radio" name="base" value="olive"><span class="dot" style="background:#4E5637"></span><span class="tag">Storm Olive</span></label>
+              <label class="swatch"><input type="radio" name="base" value="white"><span class="dot" style="background:#F5F1E6"></span><span class="tag">Crisp White</span></label>
+            </div>
+          </div>
+
+          <div class="ctrl-group">
+            <div class="ctrl-label"><span>2. Streetwear Graphic Style</span><strong id="ctrl-style-label">OG Silver Drip</strong></div>
+            <div class="swatches" id="customizer-styles">
+              <label class="swatch active"><input type="radio" name="style" value="drip" checked><span class="dot" style="background:#B8BCC2"></span><span class="tag">OG Silver Drip</span></label>
+              <label class="swatch"><input type="radio" name="style" value="bolt"><span class="dot" style="background:#FFE600"></span><span class="tag">Volt Yellow Burst</span></label>
+              <label class="swatch"><input type="radio" name="style" value="pinkcamo"><span class="dot" style="background:#FF148A"></span><span class="tag">Lil Drip Pink Camo</span></label>
+              <label class="swatch"><input type="radio" name="style" value="cyan"><span class="dot" style="background:#00D4FF"></span><span class="tag">Electric Cyan Wave</span></label>
+              <label class="swatch"><input type="radio" name="style" value="legend"><span class="dot" style="background:#FFE600"></span><span class="tag">97 mg/dL Legend Crest</span></label>
+              <label class="swatch"><input type="radio" name="style" value="tag"><span class="dot" style="background:#00D4FF"></span><span class="tag">Neon Stencil Tag</span></label>
+            </div>
+          </div>
+
+          <div class="ctrl-group">
+            <div class="studio-inputs-row">
+              <div>
+                <div class="ctrl-label"><span>3. Role Edition Badge</span></div>
+                <select id="customizer-role" class="studio-select" aria-label="Role Edition Tag">
+                  <option value="Adult">Adult</option>
+                  <option value="Teen">Teen</option>
+                  <option value="Kid">Kid</option>
+                  <option value="Mom">Mom (Warrior Mom)</option>
+                  <option value="Dad">Dad (Warrior Dad)</option>
+                  <option value="Stepdad">Stepdad (Bonus Legend)</option>
+                  <option value="Siblings">Siblings (Sibling Squad)</option>
+                  <option value="Family">Family (Family Legends)</option>
+                  <option value="Grandma">Grandma (OG Grandma)</option>
+                  <option value="Grandpa">Grandpa (OG Grandpa)</option>
+                  <option value="Girlfriend">Girlfriend (Ride-or-Die)</option>
+                  <option value="Boyfriend">Boyfriend (Ride-or-Die)</option>
+                  <option value="Husband">Husband (Legendary)</option>
+                  <option value="Wife">Wife (Legendary)</option>
+                  <option value="Friends">Friends (Day-One Crew)</option>
+                </select>
+              </div>
+              <div>
+                <div class="ctrl-label"><span>4. Custom Meter / Tag Text</span></div>
+                <input type="text" id="customizer-tag-text" class="studio-input" value="97 mg/dL" maxlength="18" placeholder="e.g. 97 mg/dL or LIL DRIP">
+              </div>
+            </div>
+          </div>
+
+          <div class="ctrl-group">
+            <div class="ctrl-label">
+              <span>5. Fit Size (Youth XS – Adult 4XL)</span>
+              <button type="button" id="studio-size-guide-btn" style="color:var(--cyan);font-size:.72rem;font-weight:800;text-decoration:underline;">📏 Size Chart</button>
+            </div>
+            <select id="customizer-size" class="studio-select" aria-label="Shirt Size" style="margin-bottom:8px;">
+              <option value="Youth XS">Youth XS</option>
+              <option value="Youth S">Youth S</option>
+              <option value="Youth M">Youth M</option>
+              <option value="Youth L">Youth L</option>
+              <option value="Youth XL">Youth XL</option>
+              <option value="Teen S">Teen S</option>
+              <option value="Teen M">Teen M</option>
+              <option value="Teen L">Teen L</option>
+              <option value="Teen XL">Teen XL</option>
+              <option value="Adult S">Adult S</option>
+              <option value="Adult M">Adult M</option>
+              <option value="Adult L" selected>Adult L</option>
+              <option value="Adult XL">Adult XL</option>
+              <option value="Adult 2XL">Adult 2XL</option>
+              <option value="Adult 3XL">Adult 3XL</option>
+              <option value="Adult 4XL">Adult 4XL</option>
+            </select>
+          </div>
+
+          <div class="studio-cta-row">
+            <button type="button" id="customizer-add-cart" class="btn primary" style="flex:2;">+ Add Custom Tee to Drip Bag ($36)</button>
+            <button type="button" id="customizer-reset" class="btn ghost" style="flex:1;">↺ Reset Studio</button>
           </div>
         </div>
-      </div>
-      <div style="text-align:center; margin-top:12px;">
-        <button id="customizer-reset" class="btn ghost" style="font-size:.8rem; padding:7px 16px;">↺ Reset customizer</button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ CATALOG ═══ -->
+<!-- ═══ 33-TEE CATALOG ═══ -->
 <section class="catalog" id="shop">
   <div class="wrap">
     <div class="section-head">
-      <h2>33 <span class="run">LOW LiFE LEGENDS™  ·  DIABETIC DRIPWEAR</span></h2>
-      <p style="color:rgba(255,255,255,.6);margin-top:6px;">The full family crew — core age groups + 12 supporter roles × 2 colorways.</p>
+      <h2>33 Signature Tees <span class="run">LOW LiFE LEGENDS™ · DIABETIC DRIPWEAR</span></h2>
+      <p style="color:rgba(255,255,255,.68);margin-top:6px;">
+        The complete 33-shirt lineup: 9 core age-group legends (Adults, Teenagers, Kids) + 12 family &amp; crew supporter roles in both <strong>OG Black &amp; Silver Drip</strong> and <strong>Spray-Paint Graffiti Pop</strong>.
+      </p>
     </div>
 
     <div class="catalog-toolbar">
-      <div class="search-wrap">
-        <input type="text" class="search" id="search" placeholder="Search tees, roles, fits…">
-        <span class="clear" data-clear="1">✕</span>
+      <div class="toolbar-top">
+        <div class="search-wrap">
+          <input type="text" class="search" id="search" placeholder="Search 33 tees by name, role (Mom, Dad, Grandpa, Kid…), fit, or colorway…" aria-label="Search catalog">
+          <span class="clear" data-clear="1" title="Clear search">✕</span>
+        </div>
+
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <select id="colorway-filter" class="studio-select" style="width:auto;padding:9px 12px;font-size:.78rem;" aria-label="Filter by colorway">
+            <option value="all">All Colorways (33)</option>
+            <option value="OG Black & Silver">OG Black &amp; Silver (16)</option>
+            <option value="Graffiti Pop">Spray-Paint Graffiti Pop (17)</option>
+          </select>
+
+          <select id="sort-select" class="studio-select" style="width:auto;padding:9px 12px;font-size:.78rem;" aria-label="Sort tees">
+            <option value="featured">Sort: Featured Crew Order</option>
+            <option value="price-asc">Price: Low to High ($28–$36)</option>
+            <option value="price-desc">Price: High to Low ($36–$28)</option>
+            <option value="name-asc">Name: A to Z</option>
+          </select>
+
+          <div class="view-toggle" role="group" aria-label="Shirt view mode">
+            <button type="button" class="view-btn active" data-view="front">Front Print</button>
+            <button type="button" class="view-btn" data-view="back">Back Print</button>
+          </div>
+
+          <button type="button" class="filt-tab" id="size-guide-open">📏 Size Guide</button>
+        </div>
       </div>
-      <div class="filt-tabs" id="filt-tabs">
-        ${FILTER_GROUPS.map(g => `<button class="filt-tab ${g.id==='all'?'active':''}" data-filter="${g.id}">${g.label} <span class="sub">(${g.count})</span></button>`).join('')}
-      </div>
-      <div class="view-toggle">
-        <button class="view-btn active" data-view="front">Front</button>
-        <button class="view-btn" data-view="back">Back</button>
-      </div>
-      <div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap;">
-        <button class="filt-tab" id="size-guide-open" style="background:rgba(255,255,255,.06);color:rgba(255,255,255,.6);padding:6px 12px;border-radius:20px;font-size:.7rem;text-transform:uppercase;letter-spacing:1px;border:1px solid rgba(255,255,255,.12);cursor:pointer;">📏 Size Guide</button>
+
+      <div class="filt-tabs" id="filt-tabs" role="tablist" aria-label="Category filters">
+        <button type="button" class="filt-tab active" data-filter="all">All Tees <span class="sub">(33)</span></button>
+        <button type="button" class="filt-tab" data-filter="adults">Adults <span class="sub">(3)</span></button>
+        <button type="button" class="filt-tab" data-filter="teens">Teenagers <span class="sub">(3)</span></button>
+        <button type="button" class="filt-tab" data-filter="kids">Kids <span class="sub">(3)</span></button>
+        <button type="button" class="filt-tab" data-filter="parents">Parents <span class="sub">(6)</span></button>
+        <button type="button" class="filt-tab" data-filter="grandparents">Grandparents <span class="sub">(4)</span></button>
+        <button type="button" class="filt-tab" data-filter="partners">Partners <span class="sub">(8)</span></button>
+        <button type="button" class="filt-tab" data-filter="crew">Crew <span class="sub">(6)</span></button>
       </div>
     </div>
 
-    <div class="grid" id="catalog-grid"></div>
-    <div class="center-block" style="text-align:center;color:rgba(255,255,255,.5);font-size:.85rem;padding:24px;">Spray-paint hover micro-animations on every card · front/back view toggle · native search · role + colorway filters</div>
+    <div class="grid" id="catalog-grid" aria-live="polite"></div>
   </div>
 </section>
 
-<!-- ═══ QUICK VIEW MODAL ═══ -->
-<div class="quickview" id="quickview" role="dialog" aria-modal="true" aria-label="Quick view">
-  <div class="qv-panel">
-    <div class="qv-close" id="qv-close">✕</div>
-    <div class="qv-img">
-      <div class="main" id="qv-main">
-        <svg viewBox="0 0 300 420" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <rect x="8" y="8" width="284" height="404" rx="8" fill="#08090C"/>
-          <text x="150" y="120" text-anchor="middle" font-family="Courier New" font-size="26" font-weight="bold" fill="#B8BCC2">DIABETIC</text>
-          <text x="150" y="158" text-anchor="middle" font-family="Courier New" font-size="22" font-weight="bold" fill="#FFE600">LIFE™</text>
-          <path d="M40 180 L40 192 L78 180" stroke="#FFE600" stroke-width="5" fill="none" stroke-linecap="round"/>
-          <rect x="46" y="150" width="8" height="34" rx="2" fill="#B8BCC2" opacity=".7"/>
-          <rect x="54" y="150" width="8" height="34" rx="2" fill="#B8BCC2" opacity=".7"/>
-          <rect x="62" y="150" width="8" height="34" rx="2" fill="#B8BCC2" opacity=".7"/>
-          <rect x="26" y="200" width="48" height="48" rx="8" fill="#FF148A" stroke="#000" stroke-width="3"/>
-          <text x="50" y="233" text-anchor="middle" font-family="Arial Black" font-size="18" font-weight="bold" fill="#08090C">LOGO</text>
-          <rect x="100" y="350" width="100" height="60" rx="4" fill="#B8BCC2"/>
-          <text x="150" y="380" text-anchor="middle" font-family="Courier New" font-size="18" font-weight="bold" fill="#08090C">DIABETIC</text>
-          <text x="150" y="406" text-anchor="middle" font-family="Arial Black" font-size="22" font-weight="bold" fill="#FF148A">LIF WARE</text>
-          <text x="150" y="424" text-anchor="middle" font-family="Arial Black" font-size="12" font-weight="bold" fill="#FFE600">QUALITY STREET FIT</text>
-        </svg>
-      </div>
-      <div class="thumbs" id="qv-thumbs"></div>
-    </div>
-    <div class="qv-body">
-      <div class="qv-row"><label>Product</label><div class="val" id="qv-name">—</div></div>
-      <div class="qv-row"><label>Role Edition</label><div class="val" id="qv-role">—</div></div>
-      <div class="qv-row"><label>Fit</label><div class="val" id="qv-fit">—</div></div>
-      <div class="qv-row"><label>Size (in drawer)</label><div class="val" id="qv-size">—</div></div>
-      <div class="qv-row"><label>Price</label><div class="val" id="qv-price">$34</div></div>
-      <div class="qv-row"><label>Graphic Style</label>
-        <div class="qv-attrs" id="qv-graphic-list"></div>
-      </div>
-      <div class="qv-row"><label>Colorway</label>
-        <div class="qv-attrs" id="qv-colorway-list"></div>
-      </div>
-    </div>
-    <div class="qv-actions">
-      <button class="btn ghost" id="qv-remove" style="display:none">✕ Remove from Drip Bag</button>
-      <button class="btn primary" id="qv-cart">+ Add to Drip Bag</button>
-      <button class="btn secondary" id="qv-size-guide">📏 Size Guide</button>
-    </div>
-  </div>
-</div>
-
-<!-- ═══ BUNDLE BUILDER ═══ -->
+<!-- ═══ WHOLE FAMILY LEGENDS — BUNDLE BUILDER ═══ -->
 <section class="bundle" id="bundles">
   <div class="wrap">
     <div class="section-head">
-      <h2>✦ Whole Family Legends <span class="run">— bundle builder</span></h2>
-      <p style="color:rgba(255,255,255,.6);">Mix & match any of the 33 tees. Automatic tiered discounts: <strong>3+ tees = 15% off · 5+ tees = 25% off</strong>.</p>
+      <h2>✦ Whole Family Legends <span class="run">Crew Bundle Builder · Up to 25% Off</span></h2>
+      <p style="color:rgba(255,255,255,.68);margin-top:6px;">
+        Load a curated family pack with one click or mix &amp; match any of the 33 tees.
+        <strong>3+ tees = 15% OFF · 5+ tees = 25% OFF</strong> applied automatically.
+      </p>
     </div>
+
+    <!-- 1-Click Curated Family Crew Presets -->
+    <div class="preset-grid" id="preset-grid"></div>
+
     <div class="bundle-grid">
-      <div class="slab" style="padding:16px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-          <span style="color:rgba(255,255,255,.8);font-size:.85rem;">Your Crew Packs <span class="sub" id="bundle-count">0 tees</span></span>
-          <span class="sub" id="bundle-tier">0 tees — full price</span>
+      <div class="slab" style="padding:20px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; flex-wrap:wrap; gap:8px;">
+          <span style="color:var(--white);font-weight:800;font-size:.95rem;">Your Active Crew Pack (<span id="bundle-count" style="color:var(--volt);">0 tees</span>)</span>
+          <span id="bundle-tier-badge" style="font-size:.76rem;font-weight:800;color:var(--cyan);text-transform:uppercase;letter-spacing:1px;">Add 3+ tees to unlock 15% off</span>
         </div>
-        <div class="bundle-list" id="bundle-list" style="max-height:220px; overflow-y:auto;"></div>
-        <div class="savings-meter" style="margin-top:12px;">
-          <div class="row"><span class="label">Discount tier</span><span class="val" id="bundle-tier">0%</span></div>
-          <div class="meter-bg"><div class="meter-fill" id="bundle-meter" style="width:0%"></div></div>
-          <div class="row"><span class="label">You save</span><span class="val" id="bundle-savings">—</span></div>
+
+        <!-- Quick-add any tee directly inside Bundle Builder -->
+        <div class="bundle-quick-add">
+          <select id="bundle-picker-tee" class="studio-select" style="flex:2;min-width:190px;font-size:.8rem;" aria-label="Select tee to add to bundle"></select>
+          <select id="bundle-picker-size" class="studio-select" style="flex:1;min-width:110px;font-size:.8rem;" aria-label="Select size for bundle tee"></select>
+          <button type="button" id="bundle-picker-add" class="btn cyan-btn" style="padding:9px 16px;font-size:.78rem;">+ Add Tee</button>
+        </div>
+
+        <div class="bundle-list" id="bundle-list"></div>
+      </div>
+
+      <div class="slab" style="padding:22px; display:flex; flex-direction:column; gap:16px;">
+        <div class="savings-meter">
+          <div class="row">
+            <span class="label">Active Discount Tier</span>
+            <span class="val" id="bundle-tier">0% (Full Price)</span>
+          </div>
+          <div class="meter-bg">
+            <div class="meter-fill" id="bundle-meter" style="width:0%"></div>
+          </div>
+          <div style="font-size:.75rem;color:rgba(255,255,255,.65);margin-bottom:6px;" id="bundle-meter-label">Add 3 tees for 15% OFF or 5 tees for 25% OFF</div>
+          <div class="row">
+            <span class="label">Crew Bundle Savings</span>
+            <span class="val" id="bundle-savings">$0.00</span>
+          </div>
           <div class="total-box">
-            <span>Total</span>
+            <span>Bundle Total</span>
             <span class="grand" id="bundle-total">$0.00</span>
           </div>
         </div>
-      </div>
-      <div class="slab" style="padding:16px; display:flex; flex-direction:column; justify-content:center;">
-        <p style="color:rgba(255,255,255,.7);line-height:1.7;font-size:.9rem;">
-          Build a crew: <strong style="color:var(--white)">Kid Tee + Mom + Dad + Stepdad + Siblings + Grandma + Grandpa</strong> — the more legends you pack, the deeper the discount. Every extra tee lowers the whole bundle.
+
+        <p style="color:rgba(255,255,255,.72);line-height:1.6;font-size:.86rem;">
+          Build your unstoppable support squad: <strong style="color:var(--white)">Kid Tee + Warrior Mom + Warrior Dad + Bonus Stepdad + Siblings + Grandma + Grandpa</strong>. Every tee in your Drip Bag counts toward the bundle tier!
         </p>
-        <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;">
-          <a class="btn primary" style="flex:1; min-width:140px;" id="bundle-to-cart">📦 Dump Bundle to Drip Bag</a>
-          <a class="btn ghost" style="flex:1; min-width:140px;" id="bundle-clear">Clear</a>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn primary" style="flex:2;" id="bundle-to-cart">🛍️ Open Drip Bag &amp; Checkout</button>
+          <button type="button" class="btn ghost" style="flex:1;" id="bundle-clear">Clear Pack</button>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ STORY ═══ -->
+<!-- ═══ STORY & FAQ ═══ -->
 <section class="story" id="story">
   <div class="wrap">
     <div class="section-head" style="text-align:center;">
-      <h2>✦ The Story of Lil Drip &amp; 97 mg/dL</h2>
+      <h2 style="justify-content:center;">✦ The Story of Lil Drip &amp; 97 mg/dL</h2>
+      <p style="color:rgba(255,255,255,.68);max-width:680px;margin:8px auto 0;">
+        How a diabetic warrior’s daily grind inspired a family-wide streetwear movement.
+      </p>
     </div>
-    <div class="steps">
-      ${STORY_STEPS.map(s => `<div class="step" data-num="${s.num}"><h3>${s.title}</h3><p>${s.body}</p></div>`).join('')}
+
+    <div class="steps" id="story-steps">
+      <div class="step" data-num="01">
+        <h3>The Origin</h3>
+        <p>Low Life Legends™ began inside a real diabetic warrior’s home — transforming 3 AM finger-pricks, sensor swaps, and low-blood-sugar battles into fearless streetwear pride.</p>
+      </div>
+      <div class="step" data-num="02">
+        <h3>The Face: Lil Drip</h3>
+        <p>Lil Drip — inspired by the founder’s son — rocks his hot-pink camo hoodie and holds the meter steady at 97 mg/dL: proof that mastering diabetes makes you an everyday legend.</p>
+      </div>
+      <div class="step" data-num="03">
+        <h3>The 33-Tee Crew Roll Call</h3>
+        <p>Nobody fights T1D or T2D alone. Every tee carries the DIABETIC LIFE™ chest piece, the Lil Drip sleeve crest, and dedicated editions for Mom, Dad, Stepdad, Grandparents, Partners &amp; Crew.</p>
+      </div>
+      <div class="step" data-num="04">
+        <h3>230 GSM Streetwear Armor</h3>
+        <p>Cut from ultra-soft 230 GSM heavyweight combed cotton with drop-shoulder freedom so CGM sensors, Omnipods, and pump sites stay comfortable and snag-free all day.</p>
+      </div>
     </div>
-    <div style="text-align:center; margin-top:26px; padding:20px; border:1px dashed rgba(255,255,255,.25); border-radius:8px; color:rgba(255,255,255,.6);">
-      <span style="font-size:2.4rem;">🔥</span>
-      <p style="margin-top:8px; font-size:1.05rem;"><strong>Lil Drip holds the meter at 97 mg/dL.</strong> Repping Diabetic Dripwear turns every blood-sugar battle into street-gun pride.</p>
-      <p style="font-size:.8rem; color:rgba(255,255,255,.45);">use #DiabeticDripwear &amp; tag 3 legends — you're in the crew.</p>
+
+    <div style="text-align:center; margin-top:32px; padding:26px; background:linear-gradient(135deg, rgba(13,59,82,.55), rgba(255,20,138,.12)); border:1.5px dashed var(--volt); border-radius:14px;">
+      <div style="font-family:var(--font-display);font-size:1.35rem;color:var(--volt);">🔥 LIL DRIP HOLDS THE METER AT 97 mg/dL 🔥</div>
+      <p style="margin-top:8px; font-size:1rem; color:rgba(255,255,255,.88);">Repping Diabetic Dripwear turns every blood-sugar check into street-certified pride.</p>
+      <p style="font-size:.8rem; color:var(--cyan); margin-top:6px; font-family:var(--font-nerd);">TAG #DiabeticDripwear &amp; #LowLifeLegends97 — YOU'RE IN THE CREW.</p>
+    </div>
+
+    <!-- Diabetic Warrior FAQ -->
+    <div style="margin-top:56px;">
+      <div class="section-head">
+        <h2>✦ Diabetic Warrior FAQ <span class="run">FIT · SENSORS · CARE · BUNDLES</span></h2>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item">
+          <h4>Are the tees comfortable over CGM sensors and insulin pump sites?</h4>
+          <p>100%. Every tee is cut with a relaxed street fit and ultra-smooth interior combed cotton yarns so Dexcom, Libre, Omnipod, and tandem infusion sites never catch or chafe.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How does the Family Crew Bundle discount work?</h4>
+          <p>Mix and match ANY 3 or more tees (across Youth, Teen, and Adult sizes, including custom Spray Lab tees!) to automatically unlock 15% OFF at 3+ tees and 25% OFF at 5+ tees.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What is the difference between OG Black &amp; Silver and Graffiti Pop?</h4>
+          <p>OG Black &amp; Silver features liquid chrome/metallic silver DIABETIC LIFE™ drip graphics on dark tees. Graffiti Pop brings high-voltage Volt Yellow (#FFE600), Hot Pink (#FF148A), and Electric Cyan (#00D4FF) street art.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Why 97 mg/dL on Lil Drip’s glucose meter?</h4>
+          <p>97 mg/dL is that sweet-spot, steady-in-range number every diabetic warrior and parent celebrates after riding out a tough low or stubborn high.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+</main>
 
-<!-- ═══ SIZE GUIDE ═══ -->
-<div class="sizeguide" id="size-guide" role="dialog" aria-modal="true" aria-label="Size guide">
-  <div class="sg-panel">
-    <div class="sg-close" id="sg-close">✕</div>
-    <div class="sg-nav">
-      <button class="active" data-cat="adults">Adults</button>
-      <button data-cat="teens">Teens</button>
-      <button data-cat="kids">Kids</button>
-    </div>
-    <div class="sg-chart" id="sg-chart"></div>
-    <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;">
-      <button id="size-guide-kids" class="filt-tab" style="font-size:.7rem;padding:6px 12px;">📏 Kids &amp; Teens</button>
+<!-- ═══ QUICK VIEW MODAL ═══ -->
+<div class="quickview" id="quickview" role="dialog" aria-modal="true" aria-label="Product Quick View">
+  <div class="qv-panel">
+    <button type="button" class="qv-close" id="qv-close" aria-label="Close quick view">✕</button>
+    <div class="qv-layout">
+      <div class="qv-img">
+        <div class="main" id="qv-main"></div>
+        <div class="qv-thumbs" id="qv-thumbs"></div>
+      </div>
+      <div class="qv-details">
+        <div class="qv-row">
+          <label>Signature Tee</label>
+          <div class="val" id="qv-name" style="font-family:var(--font-display);font-size:1.35rem;color:var(--volt);">—</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+          <div class="qv-row"><label>Role Edition</label><div class="val" id="qv-role">—</div></div>
+          <div class="qv-row"><label>Street Fit</label><div class="val" id="qv-fit">—</div></div>
+          <div class="qv-row"><label>Price</label><div class="val" id="qv-price" style="color:var(--volt);font-size:1.25rem;">$34</div></div>
+        </div>
+        <div class="qv-row">
+          <label>Design Notes</label>
+          <p id="qv-desc" style="font-size:.86rem;color:rgba(255,255,255,.75);line-height:1.55;">—</p>
+        </div>
+        <div class="qv-row">
+          <label>Select Size</label>
+          <select id="qv-size-select" class="studio-select"></select>
+        </div>
+        <div class="qv-row">
+          <label>Preview Graphic Style</label>
+          <div class="qv-attrs" id="qv-graphic-list"></div>
+        </div>
+        <div class="qv-row">
+          <label>Colorway Edition</label>
+          <div class="qv-attrs" id="qv-colorway-list"></div>
+        </div>
+        <div class="qv-actions">
+          <button type="button" class="btn primary" id="qv-cart" style="flex:2;">+ Add to Drip Bag</button>
+          <button type="button" class="btn ghost" id="qv-size-guide">📏 Size Guide</button>
+          <button type="button" class="btn ghost" id="qv-remove" style="display:none;color:#ff6b6b;border-color:#ff6b6b;">✕ Remove</button>
+        </div>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- ═══ CART DRAWER ═══ -->
+<!-- ═══ SIZE GUIDE MODAL ═══ -->
+<div class="sizeguide" id="size-guide" role="dialog" aria-modal="true" aria-label="Size guide">
+  <div class="sg-panel">
+    <button type="button" class="sg-close" id="sg-close" aria-label="Close size guide">✕</button>
+    <h2>✦ Diabetic Dripwear™ Size Chart — <span id="sg-cat">Adults</span></h2>
+    <p class="sub" style="color:rgba(255,255,255,.65);font-size:.84rem;">230 GSM pre-shrunk combed cotton. Relaxed streetwear drape — size up for an oversized hype fit.</p>
+    <div class="sg-nav">
+      <button type="button" class="active" data-cat="adults">Adults (S–4XL)</button>
+      <button type="button" data-cat="teens">Teenagers (S–XL)</button>
+      <button type="button" data-cat="kids">Kids / Youth (XS–XL)</button>
+    </div>
+    <div class="sg-chart" id="sg-chart"></div>
+  </div>
+</div>
+
+<!-- ═══ CART DRAWER (DRIP BAG) ═══ -->
 <div class="drawer-overlay" id="drawer-overlay"></div>
-<div class="drawer" id="drawer">
+<aside class="drawer" id="drawer" aria-label="Drip Bag Shopping Cart">
   <div class="drawer-head">
-    <h2>✦ Drip Bag <span class="sub">${cartCount()} item${cartCount()!==1?'s':''}</span></h2>
-    <button id="drawer-close">✕</button>
+    <h2>✦ Drip Bag <span class="sub" id="drawer-count-label">(0 items)</span></h2>
+    <button type="button" id="drawer-close" style="font-size:1.2rem;padding:4px 8px;" aria-label="Close cart">✕</button>
   </div>
   <div class="drawer-body" id="drawer-body"></div>
   <div class="drawer-foot">
+    <div style="display:flex;gap:6px;margin-bottom:10px;">
+      <input type="text" id="promo-input" class="studio-input" placeholder="Promo code (try LILDRIP97)" style="padding:7px 10px;font-size:.78rem;">
+      <button type="button" id="promo-apply" class="btn ghost" style="padding:7px 12px;font-size:.75rem;">Apply</button>
+    </div>
     <div class="row"><span>Subtotal</span><span id="drawer-total">$0.00</span></div>
     <div class="row saved" id="drawer-saved"></div>
-    <div class="row total"><span style="color:var(--white)">Final Total</span> <strong class="finish" id="drawer-final">$0.00</strong></div>
-    <button class="btn primary" id="checkout-btn" style="margin-top:8px;">▶ Simulate Checkout</button>
+    <div class="row saved" id="drawer-promo-saved" style="color:var(--cyan);"></div>
+    <div class="row total"><span>Final Total</span> <strong id="drawer-final" style="color:var(--volt);font-size:1.3rem;">$0.00</strong></div>
+    <button type="button" class="btn primary" id="checkout-btn" style="margin-top:10px;">▶ Proceed to Checkout</button>
   </div>
+</aside>
+
+<!-- ═══ CHECKOUT / ORDER CONFIRMATION MODAL ═══ -->
+<div class="checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-label="Checkout">
+  <div class="sg-panel" id="checkout-panel"></div>
 </div>
 
 <!-- ═══ FOOTER ═══ -->
@@ -332,54 +614,54 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="brand-logo" style="margin-bottom:10px;">
-          <svg viewBox="0 0 200 60" width="100%" height="100%">
-            <text x="4" y="42" font-family="Arial Black" font-size="34" font-weight="900" fill="#FFE600" stroke="#08090C" stroke-width="3">LOW</text>
-            <text x="4" y="56" font-family="Arial Black" font-size="22" font-weight="900" fill="#FF148A" stroke="#08090C" stroke-width="3">LIF</text>
-            <text x="150" y="42" font-family="Arial Black" font-size="34" font-weight="900" fill="#FF148A" stroke="#08090C" stroke-width="3">LEGENDS</text>
-            <text x="152" y="56" font-family="Arial Black" font-size="22" font-weight="900" fill="#FFE600" stroke="#08090C" stroke-width="3">™</text>
+        <div class="brand-logo" style="margin-bottom:10px;width:160px;">
+          <svg viewBox="0 0 230 64" width="100%" height="100%">
+            <text x="4" y="34" font-family="'Arial Black', Impact, sans-serif" font-size="30" font-weight="900" fill="#FFE600" stroke="#08090C" stroke-width="4" paint-order="stroke">LOW LiFE</text>
+            <text x="4" y="57" font-family="'Arial Black', Impact, sans-serif" font-size="24" font-weight="900" fill="#FF148A" stroke="#08090C" stroke-width="4" paint-order="stroke">LEGENDS™</text>
           </svg>
         </div>
-        <p style="font-size:.82rem; color:rgba(255,255,255,.55);">Low Life Legends™ — Diabetic Dripwear™ — DIABETIC LIFE™™ —<br>lore by the founder's son, Lil Drip.</p>
+        <p>Low Life Legends™ · Diabetic Dripwear™ · DIABETIC LIFE™<br>Inspired by the founder’s son, <strong>Lil Drip (97 mg/dL)</strong>.</p>
       </div>
       <div>
         <h4>Woven Neck Label</h4>
         <ul class="labelled-list">
-          <li>Storm Olive / Carbamide</li>
-          <li>Heavyweight 230g</li>
-          <li>LIF DOMESTIC 001</li>
-          <li>Diabetic Dripwear™</li>
+          <li>230 GSM Heavyweight Cotton</li>
+          <li>CGM &amp; Pump Snag-Free Seams</li>
+          <li>Serial: LIF DOMESTIC 001</li>
+          <li>Diabetic Dripwear™ Official</li>
         </ul>
       </div>
       <div>
-        <h4>Authentication</h4>
+        <h4>33-Tee Crew Lineup</h4>
         <ul class="labelled-list">
-          <li>Serial on care tag</li>
-          <li>Sticker pack preview</li>
-          <li>© 2026 LOW LiFE LEGENDS™</li>
+          <li><a href="#shop" data-footer-filter="adults">Adults, Teens &amp; Kids (9)</a></li>
+          <li><a href="#shop" data-footer-filter="parents">Mom, Dad &amp; Stepdad (6)</a></li>
+          <li><a href="#shop" data-footer-filter="grandparents">OG Grandma &amp; Grandpa (4)</a></li>
+          <li><a href="#shop" data-footer-filter="partners">Partners, Siblings &amp; Crew (14)</a></li>
         </ul>
       </div>
       <div>
-        <h4>Service</h4>
+        <h4>Warrior Support</h4>
         <ul class="labelled-list">
-          <li>Shipping &amp; returns</li>
-          <li>Size guide</li>
-          <li>Diabetic Warrior FAQ</li>
-          <li>Gift a legend</li>
+          <li><a href="#bundles">3+ Tees = 15% Off · 5+ = 25% Off</a></li>
+          <li><a href="#spray-lab">Spray Lab Custom Studio</a></li>
+          <li><a href="#story">The 97 mg/dL Story &amp; FAQ</a></li>
+          <li><a href="START-HERE.html">Quick-Start &amp; Brand Guide</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 LOW LiFE LEGENDS™ — Diabetic Dripwear™</span>
+      <span>© 2026 LOW LiFE LEGENDS™ — Diabetic Dripwear™. All Rights Reserved.</span>
       <div class="mid">
-        <span>Made for warriors, by warriors.</span>
-        <span>WCAG 2.2 AA — reduced motion supported.</span>
+        <span>Made for diabetic warriors, by warriors.</span>
+        <span>WCAG 2.2 AA · PWA Offline Ready</span>
       </div>
     </div>
   </div>
 </footer>
 
 <!-- ═══ SCRIPTS ═══ -->
+<script src="assets/brand-assets.js"></script>
 <script src="js/store.js"></script>
 <script src="js/app.js"></script>
 </body>
