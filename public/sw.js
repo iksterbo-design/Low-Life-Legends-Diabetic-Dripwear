@@ -2,7 +2,7 @@
    LOW LIFE LEGENDS™  •  Diabetic Dripwear — Service Worker
    Offline-first: network-first for navigation, cache-first for assets.
    ========================================================================== */
-const CACHE = 'dripwear-v2';
+const CACHE = 'dripwear-v3-102';
 const ASSETS = [
   '../',
   '../index.html',

@@ -1,7 +1,7 @@
 {
   "name": "low-life-legends-diabetic-dripwear",
-  "version": "2.0.0",
-  "description": "Low Life Legends™ Diabetic Dripwear storefront — 33 tees, Spray Lab customizer, bundle builder, PWA",
+  "version": "3.0.0",
+  "description": "Low Life Legends™ Diabetic Dripwear storefront — 102 shirts (34 designs × 3 colorways), Spray Lab customizer, bundle builder, PWA",
   "private": true,
   "scripts": {
     "start": "node server.js",

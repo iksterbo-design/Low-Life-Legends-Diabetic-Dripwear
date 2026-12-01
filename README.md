@@ -1,10 +1,12 @@
 # Low Life Legends™ — Diabetic Dripwear Storefront
 
 A complete, production-ready, interactive streetwear storefront for
-**Low Life Legends™** and its flagship brand **Diabetic Dripwear** — 33 T-shirts,
-a Spray Lab customizer, a filterable catalog, a bundle builder, a cart drawer,
-a size guide, brand-logo image uploader, Web-Audio sound, PWA/offline, and
-WCAG-2.2-AA-accessible interactions.
+**Low Life Legends™** and its flagship brand **Diabetic Dripwear** — **102 T-shirts**
+(34 signature designs × 3 official colorways: OG Black & Silver, Petrol Electric Cyan,
+and Pink Camo Graffiti Pop), an interactive 9-category Crew Roster Matrix, a 17-role
+Spray Lab customizer, a multi-size family bundle builder, a slide-out Drip Bag cart drawer,
+native `<dialog>` quick-view/size-guide/checkout modals, brand-logo image uploader,
+Web-Audio sound, PWA/offline, and WCAG-2.2-AA-accessible interactions.
 
 > All palette, typography, and mascot details come straight from the official
 > artwork brief. Drop your own `DIABETIC LIFE™`, `LOW LIFE LEGENDS™`, and
