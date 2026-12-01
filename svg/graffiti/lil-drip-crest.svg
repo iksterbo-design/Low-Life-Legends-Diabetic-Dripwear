@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="crest-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D3B52"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+    <linearGradient id="drop-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#70EAFF"/>
+      <stop offset="55%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#FF148A"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield Crest -->
+  <path d="M160 16 L284 62 L284 166 C284 236 228 282 160 304 C92 282 36 236 36 166 L36 62 Z" fill="url(#crest-bg)" stroke="#FFE600" stroke-width="6"/>
+  <path d="M160 28 L270 70 L270 164 C270 226 220 268 160 288 C100 268 50 226 50 164 L50 70 Z" fill="none" stroke="#FF148A" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <!-- Crown -->
+  <path d="M122 72 L134 44 L160 60 L186 44 L198 72 Z" fill="#FFE600" stroke="#08090C" stroke-width="3"/>
+  <!-- Lil Drip Character Silhouette / Drop + Pink Camo Hoodie -->
+  <path d="M160 76 C160 76 112 132 112 168 C112 196 133 216 160 216 C187 216 208 196 208 168 C208 132 160 76 160 76 Z" fill="url(#drop-grad)" stroke="#08090C" stroke-width="5"/>
+  <!-- Sunglasses / Street Visor -->
+  <rect x="130" y="142" width="26" height="14" rx="3" fill="#08090C" stroke="#FFE600" stroke-width="2"/>
+  <rect x="164" y="142" width="26" height="14" rx="3" fill="#08090C" stroke="#FFE600" stroke-width="2"/>
+  <line x1="156" y1="148" x2="164" y2="148" stroke="#FFE600" stroke-width="3"/>
+  <!-- Smirk -->
+  <path d="M145 172 Q160 182 178 170" fill="none" stroke="#08090C" stroke-width="4" stroke-linecap="round"/>
+  <!-- 97 mg/dL Glucometer Readout Badge -->
+  <rect x="94" y="210" width="132" height="44" rx="10" fill="#08090C" stroke="#00D4FF" stroke-width="3"/>
+  <text x="160" y="236" text-anchor="middle" font-family="'Courier New', monospace" font-size="24" font-weight="900" fill="#FFE600">97 mg/dL</text>
+  <text x="160" y="249" text-anchor="middle" font-family="'Arial Black', sans-serif" font-size="9" letter-spacing="2" fill="#FF148A">LIL DRIP™ LEGEND</text>
+</svg>

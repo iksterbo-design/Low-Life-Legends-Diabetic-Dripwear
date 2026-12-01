@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="lll-volt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF366"/>
+      <stop offset="55%" stop-color="#FFE600"/>
+      <stop offset="100%" stop-color="#FFB800"/>
+    </linearGradient>
+    <linearGradient id="lll-mag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF55B0"/>
+      <stop offset="50%" stop-color="#FF148A"/>
+      <stop offset="100%" stop-color="#A80055"/>
+    </linearGradient>
+    <linearGradient id="lll-cyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#70EAFF"/>
+      <stop offset="60%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#0088AA"/>
+    </linearGradient>
+    <path id="arch-top" d="M 50,130 Q 300,35 550,130" />
+    <path id="arch-sub" d="M 90,185 Q 300,115 510,185" />
+    <filter id="extrude" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="4" dy="5" stdDeviation="0" flood-color="#08090C" flood-opacity="1"/>
+      <feDropShadow dx="2" dy="2" stdDeviation="0" flood-color="#FF148A" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+  <!-- Background spray glow & splatters -->
+  <ellipse cx="300" cy="110" rx="250" ry="75" fill="#0D3B52" opacity="0.45"/>
+  <circle cx="88" cy="64" r="7" fill="#FFE600" opacity="0.85"/>
+  <circle cx="104" cy="52" r="3.5" fill="#FFE600" opacity="0.7"/>
+  <circle cx="515" cy="60" r="8" fill="#FF148A" opacity="0.85"/>
+  <circle cx="532" cy="76" r="4" fill="#00D4FF" opacity="0.9"/>
+  <circle cx="490" cy="48" r="3" fill="#FF148A" opacity="0.7"/>
+  <circle cx="140" cy="175" r="5" fill="#00D4FF" opacity="0.8"/>
+  <circle cx="465" cy="178" r="6" fill="#FFE600" opacity="0.8"/>
+  <!-- Crown above arch -->
+  <path d="M272 44 L282 22 L300 36 L318 22 L328 44 Z" fill="url(#lll-volt)" stroke="#08090C" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="282" cy="18" r="3.5" fill="#FF148A"/>
+  <circle cx="300" cy="15" r="4" fill="#00D4FF"/>
+  <circle cx="318" cy="18" r="3.5" fill="#FF148A"/>
+  <!-- Arched LOW LIFE LEGENDS -->
+  <text font-family="'Arial Black', 'Impact', sans-serif" font-size="44" font-weight="900" letter-spacing="4" fill="url(#lll-volt)" stroke="#08090C" stroke-width="8" paint-order="stroke" filter="url(#extrude)">
+    <textPath href="#arch-top" startOffset="50%" text-anchor="middle">LOW LiFE LEGENDS™</textPath>
+  </text>
+  <!-- Arched DIABETIC DRIPWEAR -->
+  <text font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" letter-spacing="6" fill="url(#lll-cyan)" stroke="#08090C" stroke-width="6" paint-order="stroke">
+    <textPath href="#arch-sub" startOffset="50%" text-anchor="middle">DIABETIC DRIPWEAR</textPath>
+  </text>
+  <!-- Paint drips from main arch -->
+  <path d="M195 102 L195 128 Q195 134 200 134 Q205 134 205 128 L205 100 Z" fill="#FFE600" stroke="#08090C" stroke-width="2"/>
+  <path d="M300 84 L300 112 Q300 118 305 118 Q310 118 310 112 L310 84 Z" fill="#FF148A" stroke="#08090C" stroke-width="2"/>
+  <path d="M412 104 L412 126 Q412 131 416 131 Q420 131 420 126 L420 102 Z" fill="#00D4FF" stroke="#08090C" stroke-width="2"/>
+</svg>

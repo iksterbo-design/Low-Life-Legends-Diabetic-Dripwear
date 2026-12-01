@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#B8BCC2"/>
+      <stop offset="55%" stop-color="#6E7480"/>
+      <stop offset="100%" stop-color="#D8DCE2"/>
+    </linearGradient>
+    <linearGradient id="volt-drip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF566"/>
+      <stop offset="50%" stop-color="#FFE600"/>
+      <stop offset="100%" stop-color="#FF9900"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" rx="18" fill="#08090C"/>
+  <!-- Spray mist -->
+  <circle cx="70" cy="60" r="45" fill="#00D4FF" opacity="0.12"/>
+  <circle cx="330" cy="240" r="55" fill="#FF148A" opacity="0.14"/>
+  <circle cx="200" cy="150" r="95" fill="#FFE600" opacity="0.08"/>
+  <!-- DIABETIC -->
+  <text x="200" y="112" text-anchor="middle" font-family="'Arial Black', Impact, sans-serif" font-size="60" font-weight="900" letter-spacing="3" fill="url(#chrome)" stroke="#08090C" stroke-width="8" paint-order="stroke">DIABETIC</text>
+  <!-- Silver Drips from DIABETIC -->
+  <path d="M62 115 L62 146 Q62 154 67 154 Q72 154 72 146 L72 115 Z" fill="#B8BCC2"/>
+  <path d="M138 115 L138 158 Q138 166 143 166 Q148 166 148 158 L148 115 Z" fill="#B8BCC2"/>
+  <path d="M234 115 L234 148 Q234 155 239 155 Q244 155 244 148 L244 115 Z" fill="#B8BCC2"/>
+  <path d="M322 115 L322 162 Q322 170 327 170 Q332 170 332 162 L332 115 Z" fill="#B8BCC2"/>
+  <circle cx="143" cy="178" r="4.5" fill="#B8BCC2"/>
+  <circle cx="327" cy="182" r="5" fill="#B8BCC2"/>
+  <!-- LIFE™ -->
+  <text x="200" y="210" text-anchor="middle" font-family="'Arial Black', Impact, sans-serif" font-size="72" font-weight="900" letter-spacing="5" fill="url(#volt-drip)" stroke="#FF148A" stroke-width="6" paint-order="stroke">LiFE™</text>
+  <!-- Volt Drips from LIFE -->
+  <path d="M106 212 L106 258 Q106 268 112 268 Q118 268 118 258 L118 212 Z" fill="#FFE600"/>
+  <path d="M188 212 L188 274 Q188 284 194 284 Q200 284 200 274 L200 212 Z" fill="#FFE600"/>
+  <path d="M276 212 L276 250 Q276 258 282 258 Q288 258 288 250 L288 212 Z" fill="#FFE600"/>
+  <circle cx="194" cy="296" r="5.5" fill="#FFE600"/>
+  <circle cx="112" cy="280" r="4" fill="#FF148A"/>
+</svg>
